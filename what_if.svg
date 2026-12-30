@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="What if? The risk of one invented smoker of 65">
+<rect width="760" height="290" fill="#ffffff"/>
+<text x="24" y="38" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#141413">What if? The risk of one invented smoker of 65</text>
+<text x="24" y="62" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#55554f">The last answer is wrong, and the README explains why.</text>
+<text x="24" y="112" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#141413">Nothing changes</text>
+<rect x="280" y="92" width="266" height="30" fill="#8f8f88"/>
+<text x="556" y="113" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#141413">35%</text>
+<text x="24" y="158" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#141413">Blood pressure 20 points lower</text>
+<rect x="280" y="138" width="190" height="30" fill="#8f8f88"/>
+<text x="480" y="159" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#141413">25%</text>
+<text x="24" y="204" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#141413">No cigarettes</text>
+<rect x="280" y="184" width="144" height="30" fill="#8f8f88"/>
+<text x="434" y="205" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#141413">19%</text>
+<text x="24" y="250" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#141413">With blood pressure medicine</text>
+<rect x="280" y="230" width="380" height="30" fill="#ffe600" stroke="#141413"/>
+<text x="670" y="251" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#141413">50%</text>
+</svg>
